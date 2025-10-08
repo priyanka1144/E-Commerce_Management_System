@@ -1,6 +1,6 @@
-# 🛒 E-commerce Management System
+# 🛒 E-Commerce Management System
 
-A **robust and intuitive** Java-based e-commerce management system developed using Swing, engineered for efficient management of customers, products, orders, and payments.
+A **modern, secure, and user-friendly** Java-based e-commerce management system built with Swing for managing products, customers, orders, and payments efficiently.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)  
 [![Platform: Windows, macOS, Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-green)](#installation)  
@@ -22,12 +22,14 @@ A **robust and intuitive** Java-based e-commerce management system developed usi
 ---
 
 ## 🔹 Features
-✅ **Customer Management**: Register and manage customer profiles with details including name, email, phone, and address.  
-✅ **Product Management**: Add and review products with attributes such as name, price, stock quantity, and category.  
-✅ **Order Processing**: Create orders by selecting customers and products, with real-time quantity validation and stock updates.  
-✅ **Payment Handling**: Process payments using methods like Cash, Card, or UPI, with order status updates.  
-✅ **Order Overview**: Display comprehensive order details, including customer information, dates, totals, and status.  
-✅ **Cross-Platform Compatibility**: Operates seamlessly on Windows, macOS, and Linux with NetBeans IDE.  
+✅ **Product Management**: Add, update, delete, and search products with name, price, category, and stock.  
+✅ **Customer Management**: Register, edit, and remove customer profiles with contact info and ID.  
+✅ **Order Processing**: Manage customer orders, calculate totals, and handle status (Pending/Completed).  
+✅ **Cart System**: Add items to cart, view, update, and checkout easily.  
+✅ **Payment System**: Simulated payment gateway with order summary.  
+✅ **Admin Login**: Secure login with username/password (Default: `adminEcom`, `Ecom123$`).  
+✅ **Reports**: Generate daily sales and product stock reports.  
+✅ **Cross-Platform**: Works smoothly on Windows, macOS, and Linux with NetBeans.  
 
 ---
 
@@ -38,52 +40,89 @@ A **robust and intuitive** Java-based e-commerce management system developed usi
    - Download JDK from [oracle.com](https://www.oracle.com/java/technologies/javase-downloads.html).
    - Install Apache NetBeans from [netbeans.apache.org](https://netbeans.apache.org/download/index.html).
 2. **Open Project**
-   - Navigate to File > Open Project and select the `ecommerce1` folder.
+   - File > Open Project > Select the `ECommerceSystem` folder.
 3. **Run**
-   - Right-click the project in NetBeans and select Run (or press Shift+F6).
+   - Right-click project > Run (or press **Shift+F6**).
 
 ### 🍏 macOS Installation
 1. **Install JDK & NetBeans**
-   - Use the same JDK and NetBeans download links provided above.
+   - Use the same JDK and NetBeans download links.
 2. **Open & Run**
-   - Follow the same steps as for Windows.
+   - Follow the same steps as Windows.
 
 ### 🐧 Linux Installation
 1. **Install JDK & NetBeans**
-   - Execute: `sudo apt update && sudo apt install openjdk-11-jdk`
-   - Download and install NetBeans manually from [netbeans.apache.org](https://netbeans.apache.org/download/index.html).
+   - `sudo apt update && sudo apt install openjdk-11-jdk`
+   - Download and install NetBeans manually.
 2. **Open & Run**
-   - Follow the same steps as above.
+   - Follow the same process as above.
 
 ---
 
 ## 🔹 Usage
-1. **Launch Application**: Run the project to access the main interface.
-2. **Customer Registration**: Enter customer details (e.g., name, email) and click "Register" to create a profile.
-3. **Product Management**: Add new products or view the existing product catalog.
-4. **Order Placement**: Select a customer, add products with specified quantities, and click "Finish Order" to complete.
-5. **Payment Processing**: Input the order ID and payment method to finalize payments.
-6. **Order Viewing**: Access a detailed overview of all orders, including customer names, dates, totals, and status.
+1. **Login**: Use the default admin credentials to access the system.  
+2. **Manage Products**: Add or edit items with name, price, and stock.  
+3. **Manage Customers**: Register new customers or update existing profiles.  
+4. **Handle Orders**: Create new orders, add products to the cart, and confirm checkout.  
+5. **View Reports**: Check daily sales summaries and low-stock alerts.  
 
 ---
 
 ## 🔹 Technical Highlights
-🔧 **Swing-Based Interface**: Features a polished, user-friendly GUI with emoji-enhanced navigation buttons (e.g., 👤, 📦, 🛒).  
-🔒 **Input Validation**: Ensures robust validation for product prices, stock levels, order quantities, and customer data.  
-📋 **In-Memory Data Storage**: Utilizes `ArrayList` for efficient management of customers, products, orders, and payments.
+🔧 **Swing GUI**: Responsive graphical interface with modern colors (blue, white, and gold).  
+🧩 **Modular Design**: Separate panels for Products, Customers, Orders, and Reports.  
+🔒 **Input Validation**: Ensures valid email, numeric price, and positive stock.  
+🧮 **In-Memory Data Handling**: Uses ArrayList for managing data collections (products, customers, orders).  
+🧠 **Search & Filter**: Real-time search for products and customer data.
 
 ---
 
 ## 🔹 Limitations
-- **No Data Persistence**: Data is stored in memory and resets upon application closure (no database integration).  
-- **Single-User Access**: Lacks support for multiple users or authentication mechanisms.  
-- **Offline Operation**: No network connectivity or online payment processing capabilities.
+- **No Database Storage**: Data resets when program closes (no persistence).  
+- **Single Admin**: Only one admin account supported.  
+- **Offline Only**: No network or payment API integration.  
 
 ---
 
 ## 🔹 How to Upload to GitHub
-1. **Install Git**:
-   - Download from [git-scm.com](https://git-scm.com/downloads) and configure:
-     ```bash
-     git config --global user.name "Priyanka Paul"
-     
+1. **Install Git**  
+   - Download from [git-scm.com](https://git-scm.com/downloads).  
+   - Configure Git:  
+     ```
+     git config --global user.name "Your Name"
+     git config --global user.email "your@email.com"
+     ```
+2. **Initialize Git in NetBeans**  
+   - Right-click project > **Team > Git > Initialize Repository**.  
+   - Add files: **Git > Add** > Select all > OK.  
+   - Commit: **Git > Commit** > Message “Initial commit” > Commit.  
+3. **Create GitHub Repository**  
+   - Go to [github.com](https://github.com), click **+ > New repository**.  
+   - Name it **E-Commerce-Management-System**, keep empty, then create.  
+4. **Push Project to GitHub**  
+   - Right-click project > **Git > Remote > Push to Upstream**.  
+   - Enter URL:  
+     ```
+     https://github.com/YOUR_USERNAME/E-Commerce-Management-System.git
+     ```
+   - Use your GitHub username and **Personal Access Token (PAT)** as password.  
+   - (Generate PAT: GitHub → Settings → Developer settings → Personal access tokens → Generate new token → Select “repo” scope).  
+   - Push changes and verify online.  
+5. **Add README**  
+   - Upload this file in the root of your repository.  
+
+---
+
+## 🔹 Contribution
+Fork this repository, make improvements (like database integration or online payment), and submit pull requests.  
+You can also open **Issues** to suggest features or report bugs. Let’s grow this project together! 🚀  
+
+---
+
+## 🔹 License
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).  
+
+---
+
+## 📌 Developed by: Priyanka Paul
+**GitHub**: [@priyanka1144](https://github.com/priyanka1144)
